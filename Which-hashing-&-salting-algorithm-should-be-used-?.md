@@ -8,7 +8,7 @@ According to the [PHP's crypt() doc page](http://php.net/manual/en/function.cryp
 
 I have asked this on stackoverflow - but as usually - the question has been closed, because of "off topic". Yeah, sure. [link](http://stackoverflow.com/q/16726347/1114320). A reopening of the same question on stackoverflow's partner site security.stackexchange.com can be found [here](http://security.stackexchange.com/questions/36471/official-statement-on-php-net-crypt-blowfish-is-strongest-hash-algorithm-wh#36476).
 
-A similar question, with 90+ upvotes and answers with nearly 150 upvotes [here](http://stackoverflow.com/q/1561174/1114320), has also been closed due to "not constructive". Seriously, what the hell is wrong with those people ?
+A similar question, with 90+ upvotes and answers with nearly 150 upvotes [here](http://stackoverflow.com/q/1561174/1114320), has also been closed due to "not constructive".
 
 ##Benchmark: All crypt() hash/salt algorithms##
 
